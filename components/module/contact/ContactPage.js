@@ -29,6 +29,7 @@ export default function ContactPage() {
                 href="tel:+989122268806"
                 className={styles.primaryButton}
                 aria-label="تماس تلفنی با کمپ ترک اعتیاد طلوع زندگی"
+                data-analytics-location="contact_hero"
               >
                 تماس برای مشاوره
               </a>
@@ -70,15 +71,9 @@ export default function ContactPage() {
                 <a
                   href="tel:+989122268806"
                   aria-label="تماس با شماره 0912 226 8806"
+                  data-analytics-location="contact_phone_card"
                 >
                   <strong dir="ltr">0912 226 8806</strong>
-                </a>
-
-                <a
-                  href="tel:+989353060799"
-                  aria-label="تماس با شماره 0935 306 0799"
-                >
-                  <strong dir="ltr">0935 306 0799</strong>
                 </a>
 
                 <p>برای دریافت مشاوره و راهنمایی</p>
@@ -95,6 +90,7 @@ export default function ContactPage() {
               rel="noopener noreferrer"
               className={styles.contactCard}
               aria-label="ارتباط با طلوع زندگی در واتساپ"
+              data-analytics-location="contact_whatsapp_card"
             >
               <div className={styles.cardIcon} aria-hidden="true">
                 💬
@@ -330,6 +326,7 @@ export default function ContactPage() {
               href="tel:+989122268806"
               className={styles.ctaButton}
               aria-label="تماس برای مشاوره با کمپ ترک اعتیاد طلوع زندگی"
+              data-analytics-location="contact_final_cta"
             >
               تماس برای مشاوره
             </a>

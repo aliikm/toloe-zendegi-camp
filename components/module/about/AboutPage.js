@@ -1,5 +1,6 @@
 import Link from "next/link";
 import styles from ".././../../app/styles/aboutpage.module.css";
+import Image from "next/image";
 export default function AboutPage() {
   return (
     <main className={styles.page}>
@@ -46,7 +47,15 @@ export default function AboutPage() {
               aria-label="محیط کمپ ترک اعتیاد طلوع زندگی"
             >
               <div className={styles.storyImageContent}>
-                <span>طلوع زندگی</span>
+                <Image
+                  src="/image/123.avif"
+                  alt="تصویر همراهی و اتحاد "
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  style={{ objectFit: "cover" }}
+                  priority={false}
+                />
+
                 <strong>شروع یک مسیر تازه</strong>
               </div>
             </div>

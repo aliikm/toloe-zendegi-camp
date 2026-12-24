@@ -230,6 +230,7 @@ export default function ServicesPage() {
                 href="tel:+989122268806"
                 className={styles.secondaryButton}
                 aria-label="تماس مستقیم با کمپ طلوع زندگی"
+                data-analytics-location="services_hero"
               >
                 تماس مستقیم
               </a>

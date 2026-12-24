@@ -130,10 +130,9 @@
 
 .storyImage {
   width: 100%;
-  min-height: 480px;
-
+  height: 100%;
   border-radius: 28px;
-
+  position: relative;
   background: linear-gradient(
     135deg,
     rgba(127, 157, 111, 0.12),

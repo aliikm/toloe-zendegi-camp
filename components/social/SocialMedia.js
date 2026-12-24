@@ -5,7 +5,7 @@ const socialLinks = [
   {
     id: 1,
     title: "اینستاگرام",
-    href: "", // لینک واقعی اینستاگرام را وارد کن
+    href: "https://www.instagram.com/kamp.toloe.zendegi?cplk=YWVueWF2d2FzeTNt", // لینک واقعی اینستاگرام را وارد کن
     icon: <LuInstagram aria-hidden="true" />,
   },
   {
@@ -34,6 +34,7 @@ export default function SocialMedia() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={item.title}
+            data-analytics-location="footer_social"
           >
             {item.icon}
           </a>

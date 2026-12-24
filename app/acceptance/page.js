@@ -222,6 +222,7 @@ export default function AcceptancePage() {
                 href="tel:09122268806"
                 className={styles.primaryButton}
                 aria-label="تماس با طلوع زندگی برای مشاوره پذیرش"
+                data-analytics-location="acceptance_hero"
               >
                 <LuPhone aria-hidden="true" />
 
@@ -419,6 +420,7 @@ export default function AcceptancePage() {
               href="tel:09122268806"
               className={styles.nationalButton}
               aria-label="تماس با طلوع زندگی"
+              data-analytics-location="acceptance_national"
             >
               تماس با ما
               <LuPhone aria-hidden="true" />
@@ -479,6 +481,7 @@ export default function AcceptancePage() {
               href="tel:09122268806"
               className={styles.finalButton}
               aria-label="تماس با طلوع زندگی برای دریافت مشاوره"
+              data-analytics-location="acceptance_final"
             >
               <LuPhone aria-hidden="true" />
               مشاوره رایگان

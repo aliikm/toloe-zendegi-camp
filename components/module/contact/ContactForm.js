@@ -192,7 +192,12 @@ export default function ContactForm() {
           data?.message || "ارسال درخواست انجام نشد. لطفاً دوباره تلاش کنید.",
         );
       }
-
+      if (typeof window !== "undefined" && typeof window.gtag === "function") {
+        window.gtag("event", "generate_lead", {
+          form_location: "contact_page",
+          form_id: "contact_form",
+        });
+      }
       // =================================================
       // Success
       // =================================================

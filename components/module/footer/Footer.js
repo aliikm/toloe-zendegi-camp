@@ -124,7 +124,12 @@ export default function Footer() {
             <div className={styles.contactItem}>
               <LuPhone className={styles.contactIcon} aria-hidden="true" />
 
-              <a href="tel:+989122268806">۰۹۱۲۲۲۶۸۸۰۶</a>
+              <a
+                href="tel:+989122268806"
+                data-analytics-location="footer_phone"
+              >
+                ۰۹۱۲۲۲۶۸۸۰۶
+              </a>
             </div>
 
             {/* Email */}
@@ -132,7 +137,12 @@ export default function Footer() {
             <div className={styles.contactItem}>
               <LuMail className={styles.contactIcon} aria-hidden="true" />
 
-              <a href="mailto:info@toloozendegi.com">info@toloozendegi.com</a>
+              <a
+                href="mailto:info@toloozendegi.com"
+                data-analytics-location="footer_email"
+              >
+                info@toloozendegi.com
+              </a>
             </div>
 
             {/* Working Hours */}
@@ -166,7 +176,17 @@ export default function Footer() {
           <div className={styles.designerCredit}>
             طراحی سایت: <strong>Ali-Km </strong>
             <span>|</span>
-            <a href="tel:+9809127757164">تماس</a>
+            <a href="tel:+9809127757164" data-analytics-ignore="true">
+              تماس
+            </a>
+          </div>
+          <div className={styles.privacyLink}>
+            <Link
+              href="/privacy"
+              className="text-gray-400 hover:text-white transition-colors text-sm"
+            >
+              حریم خصوصی
+            </Link>
           </div>
         </div>
 
